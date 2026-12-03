@@ -38,6 +38,11 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 - Atualização automática por Velopack.
 - Interface baseada em transparência, vidro e controles compactos.
 
+## Novidades da versão 1.0.18
+
+- Ajustes abre sem travar enquanto verifica o status do Tor.
+- O status do Tor é atualizado sem bloquear a interface e sem sobrescrever páginas mais recentes.
+
 ## Novidades da versão 1.0.17
 
 - Perfil Anônimo fixo no canto inferior esquerdo.
@@ -83,9 +88,9 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 3. Caso o SmartScreen seja exibido, selecione **Mais informações → Executar assim mesmo**.
 4. O navegador criará automaticamente perfis, configurações e dados locais na pasta do usuário.
 
-Esta distribuição contém somente o executável. Não é necessário baixar pacotes `.nupkg`, `.zip`, `RELEASES` ou `releases.win.json`.
+Esta versão inclui `AirBrowser.exe` e os assets Velopack necessários para o atualizador integrado: `AirBrowser-1.0.18-full.nupkg`, `assets.win.json`, `RELEASES` e `releases.win.json`.
 
-O atualizador integrado continua preparado para futuras instalações gerenciadas pelo Velopack.
+Para instalar o navegador, baixe e execute apenas `AirBrowser.exe`; não baixe arquivos de código-fonte ou arquivos compactados de código como assets do produto.
 
 ## Requisitos
 
@@ -96,10 +101,10 @@ O atualizador integrado continua preparado para futuras instalações gerenciada
 
 ## Integridade
 
-SHA-256 do instalador `AirBrowser.exe` da versão `1.0.17`:
+SHA-256 do instalador `AirBrowser.exe` da versão `1.0.18`:
 
 ```text
-BC1F938C8A8D2325137E0B995153BD1A698585970D46D4EEACCD5DFC7C031C3B
+687FFBABCFF1449A1DA8ACD9ADA9F0206399577EC153713AE5486E7C43E16CF1
 ```
 
 ## Atalhos
