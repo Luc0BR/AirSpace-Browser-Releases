@@ -38,6 +38,11 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 - Atualização automática por Velopack.
 - Interface baseada em transparência, vidro e controles compactos.
 
+## Novidades da versão 1.0.26
+
+- A Barra Fixa e os controles de navegação ganharam mais espaço vertical e melhor alinhamento nos estados recolhido e hover.
+- A janela Anônima remove a faixa de título clara e integra minimizar, maximizar/restaurar e fechar na barra escura.
+- Voltar e Avançar têm visual consistente e estados habilitados/desabilitados sincronizados com a navegação.
 ## Novidades da versão 1.0.25
 
 - O atualizador consulta o feed da versão mais recente sem depender da API do GitHub, evitando bloqueios por limite de requisições e descobrindo a versão 1.0.24 a partir de instalações anteriores.
@@ -125,7 +130,7 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 3. Caso o SmartScreen seja exibido, selecione **Mais informações → Executar assim mesmo**.
 4. O navegador criará automaticamente perfis, configurações e dados locais na pasta do usuário.
 
-Esta versão inclui `AirBrowser.exe` e os assets Velopack necessários para o atualizador integrado: `AirBrowser-1.0.25-full.nupkg`, `assets.win.json`, `RELEASES` e `releases.win.json`.
+Esta versão inclui `AirBrowser.exe` e os assets Velopack necessários para o atualizador integrado: `AirBrowser-1.0.26-full.nupkg`, `assets.win.json`, `RELEASES` e `releases.win.json`.
 
 Para instalar o navegador, baixe e execute apenas `AirBrowser.exe`; não baixe arquivos de código-fonte ou arquivos compactados de código como assets do produto.
 
@@ -138,10 +143,10 @@ Para instalar o navegador, baixe e execute apenas `AirBrowser.exe`; não baixe a
 
 ## Integridade
 
-SHA-256 do instalador `AirBrowser.exe` da versão `1.0.25`:
+SHA-256 do instalador `AirBrowser.exe` da versão `1.0.26`:
 
 ```text
-FE4931ED9E459FD6E8B8A0E1277DABE33AB22DB502F3F9226973A9CDF61DD9F7
+D4A1626016ECA361DECA5DAC784CF537AE48CBD9B971D72BC1B144305283FBD2
 ```
 
 ## Atalhos
