@@ -38,6 +38,14 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 - Atualização automática por Velopack.
 - Interface baseada em transparência, vidro e controles compactos.
 
+## Novidades da versão 1.0.17
+
+- Perfil Anônimo fixo no canto inferior esquerdo.
+- Primeira seleção abre Ajustes para instalar/iniciar Tor.
+- Tor ativo abre uma nova janela dedicada e cyberpunk.
+- Dados temporários isolados por janela.
+- Instalação e inicialização do Tor pelo navegador.
+
 ## Novidades da versão 1.0.15
 
 - Painel de Downloads com progresso e abrir arquivo/pasta.
@@ -88,10 +96,10 @@ O atualizador integrado continua preparado para futuras instalações gerenciada
 
 ## Integridade
 
-SHA-256 do instalador `AirBrowser.exe` da versão `1.0.15`:
+SHA-256 do instalador `AirBrowser.exe` da versão `1.0.17`:
 
 ```text
-4F9D5B42B602D3253F8A2E2A303C8984A7E374D2EE11CA7ADB6633A0797724B7
+BC1F938C8A8D2325137E0B995153BD1A698585970D46D4EEACCD5DFC7C031C3B
 ```
 
 ## Atalhos
