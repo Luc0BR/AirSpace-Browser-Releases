@@ -38,6 +38,13 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 - Atualização automática por Velopack.
 - Interface baseada em transparência, vidro e controles compactos.
 
+## Novidades da versão 1.0.24
+
+- Barra Fixa compacta no topo e alinhada aos controles da janela, com expansão animada ao passar o mouse ou usar `Ctrl+L`.
+- Fixo e Flutuante são exclusivos; selecionar Fixo fecha qualquer barra flutuante.
+- O Perfil Anônimo nunca usa o perfil principal como alternativa. A janela oferece iniciar/instalar e tentar novamente o Tor.
+- Destinos fora de HTTP/HTTPS são bloqueados e falhas de navegação mostram recuperação em vez da página de erro Chromium.
+
 ## Novidades da versão 1.0.23
 
 - Verifica e aplica atualizacoes antes de abrir o navegador.
@@ -114,7 +121,7 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 3. Caso o SmartScreen seja exibido, selecione **Mais informações → Executar assim mesmo**.
 4. O navegador criará automaticamente perfis, configurações e dados locais na pasta do usuário.
 
-Esta versão inclui `AirBrowser.exe` e os assets Velopack necessários para o atualizador integrado: `AirBrowser-1.0.23-full.nupkg`, `assets.win.json`, `RELEASES` e `releases.win.json`.
+Esta versão inclui `AirBrowser.exe` e os assets Velopack necessários para o atualizador integrado: `AirBrowser-1.0.24-full.nupkg`, `assets.win.json`, `RELEASES` e `releases.win.json`.
 
 Para instalar o navegador, baixe e execute apenas `AirBrowser.exe`; não baixe arquivos de código-fonte ou arquivos compactados de código como assets do produto.
 
@@ -127,10 +134,10 @@ Para instalar o navegador, baixe e execute apenas `AirBrowser.exe`; não baixe a
 
 ## Integridade
 
-SHA-256 do instalador `AirBrowser.exe` da versão `1.0.23`:
+SHA-256 do instalador `AirBrowser.exe` da versão `1.0.24`:
 
 ```text
-DBA57E3836F0340DBBA5D3B1BE0FC7F8CB9AE843132AFA515F1960EC65CBA73A
+EF1418D799F17E0D04E8D6C72F58B9D0396A16C678421251FB940D0206103D3D
 ```
 
 ## Atalhos
