@@ -20,7 +20,7 @@
 
 **AirSpace Browser** é um navegador desktop para Windows com foco em leveza, privacidade, perfis isolados e uma interface moderna baseada em HTML/CSS/JavaScript para suas páginas internas.
 
-O nome completo do produto permanece **AirSpace Browser**. A partir da versão `1.0.12`, o arquivo executável é distribuído como **`AirBrowser.exe`**.
+O nome completo do produto continua **AirSpace Browser**. O nome visível no aplicativo e nos atalhos é **Air Browser**. A partir da versão `1.0.12`, o arquivo executável é distribuído como **`AirBrowser.exe`**.
 
 ## Funcionalidades
 
@@ -73,7 +73,7 @@ O atualizador integrado continua preparado para futuras instalações gerenciada
 SHA-256 do instalador `AirBrowser.exe` da versão `1.0.12`:
 
 ```text
-74D40C27D4FD76E7FEBEC66420EAAD5A5738DE2FD642BDB3C7BBD3ED0513B816
+2A832870D6B48C594A4E1CB7AD140847BC617E1C8507B2575C73340B51236AA1
 ```
 
 ## Atalhos
