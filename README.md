@@ -38,7 +38,7 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 - Atualização automática por Velopack.
 - Interface baseada em transparência, vidro e controles compactos.
 
-## Novidades da versão 1.0.13
+## Novidades da versão 1.0.14
 
 - Layout moderno inspirado em Safari e Zen Browser.
 - Barra superior fixa em formato pill.
@@ -53,6 +53,10 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 - Barra flutuante ou fixa estilo Safari configurável em Ajustes.
 - Atalho Ctrl+Shift+L para travar, ocultar e mostrar a barra.
 - Nome visível atualizado para **Air Browser**.
+- Painel de Downloads com progresso e abertura de arquivo/pasta.
+- Permissões sensíveis com bloqueio seguro por origem.
+- Encontrar na página, zoom, impressão e salvar como PDF.
+- Atualização automática Velopack preparada com pacote completo.
 
 ## Instalação
 
@@ -74,10 +78,10 @@ O atualizador integrado continua preparado para futuras instalações gerenciada
 
 ## Integridade
 
-SHA-256 do instalador `AirBrowser.exe` da versão `1.0.13`:
+SHA-256 do instalador `AirBrowser.exe` da versão `1.0.14`:
 
 ```text
-ADBFE47003FC89564BD43997DD80081EDBAA851C52AA8038F2A921E85E1A5152
+9605BE493489CEBC401D5C08CA7CF651D710C080FD395284FF416D40DFF72B42
 ```
 
 ## Atalhos
