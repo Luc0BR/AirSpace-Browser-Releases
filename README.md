@@ -38,6 +38,10 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 - Atualização automática por Velopack.
 - Interface baseada em transparência, vidro e controles compactos.
 
+## Novidades da versão 1.0.22
+
+- Ctrl+L volta a abrir temporariamente a barra flutuante quando ela está oculta.
+- A barra fixa permanece exclusiva e não abre uma barra flutuante.
 ## Novidades da versão 1.0.21
 
 - A barra fixa permanece visível e utilizável na página inicial, nas páginas internas e nos sites.
@@ -104,7 +108,7 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 3. Caso o SmartScreen seja exibido, selecione **Mais informações → Executar assim mesmo**.
 4. O navegador criará automaticamente perfis, configurações e dados locais na pasta do usuário.
 
-Esta versão inclui `AirBrowser.exe` e os assets Velopack necessários para o atualizador integrado: `AirBrowser-1.0.21-full.nupkg`, `assets.win.json`, `RELEASES` e `releases.win.json`.
+Esta versão inclui `AirBrowser.exe` e os assets Velopack necessários para o atualizador integrado: `AirBrowser-1.0.22-full.nupkg`, `assets.win.json`, `RELEASES` e `releases.win.json`.
 
 Para instalar o navegador, baixe e execute apenas `AirBrowser.exe`; não baixe arquivos de código-fonte ou arquivos compactados de código como assets do produto.
 
@@ -117,10 +121,10 @@ Para instalar o navegador, baixe e execute apenas `AirBrowser.exe`; não baixe a
 
 ## Integridade
 
-SHA-256 do instalador `AirBrowser.exe` da versão `1.0.21`:
+SHA-256 do instalador `AirBrowser.exe` da versão `1.0.22`:
 
 ```text
-6312ED0652F2D78D67EC5ADB9EA7C1B810DCEFAACD42265711509CA3E54A6D2A
+D56337987B9C198CB226A1699FB2C62B3F20FBD6F988B57914F1E9F167D68388
 ```
 
 ## Atalhos
