@@ -38,6 +38,13 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 - Atualização automática por Velopack.
 - Interface baseada em transparência, vidro e controles compactos.
 
+## Novidades da versão 1.0.27
+
+- Falhas de navegação de rede agora mostram uma tela local responsiva com tentar novamente, início e voltar; respostas HTTP 404 e páginas internas não são substituídas.
+- Indicadores de carregamento na busca da Home e nas barras de endereço, com overlay separado no conteúdo Anônimo.
+- Moldura RGB animada exclusiva da janela Anônima, botão acessível para limpar o histórico e expansão vertical mais compacta da Barra Fixa.
+- O hover inferior só abre a barra no modo Flutuante.
+
 ## Novidades da versão 1.0.26
 
 - A Barra Fixa e os controles de navegação ganharam mais espaço vertical e melhor alinhamento nos estados recolhido e hover.
@@ -130,7 +137,7 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 3. Caso o SmartScreen seja exibido, selecione **Mais informações → Executar assim mesmo**.
 4. O navegador criará automaticamente perfis, configurações e dados locais na pasta do usuário.
 
-Esta versão inclui `AirBrowser.exe` e os assets Velopack necessários para o atualizador integrado: `AirBrowser-1.0.26-full.nupkg`, `assets.win.json`, `RELEASES` e `releases.win.json`.
+Esta versão inclui `AirBrowser.exe` e os assets Velopack necessários para o atualizador integrado: `AirBrowser-1.0.27-full.nupkg`, `assets.win.json`, `RELEASES` e `releases.win.json`.
 
 Para instalar o navegador, baixe e execute apenas `AirBrowser.exe`; não baixe arquivos de código-fonte ou arquivos compactados de código como assets do produto.
 
@@ -143,10 +150,10 @@ Para instalar o navegador, baixe e execute apenas `AirBrowser.exe`; não baixe a
 
 ## Integridade
 
-SHA-256 do instalador `AirBrowser.exe` da versão `1.0.26`:
+SHA-256 do instalador `AirBrowser.exe` da versão `1.0.27`:
 
 ```text
-D4A1626016ECA361DECA5DAC784CF537AE48CBD9B971D72BC1B144305283FBD2
+FD8F85D4FEE75808ABB27EA77B6CB27E8D145D0F51129F90DB136869E1A8B738
 ```
 
 ## Atalhos
