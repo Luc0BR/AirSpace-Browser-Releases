@@ -38,6 +38,12 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 - Atualização automática por Velopack.
 - Interface baseada em transparência, vidro e controles compactos.
 
+## Novidades da versão 1.0.20
+
+- A primeira instalação do Tor abre o perfil Anônimo após validar o proxy SOCKS5.
+- Janela Anônima agora inclui barra de endereço, pesquisa, voltar, avançar e recarregar.
+- Navegação anônima permanece bloqueada sem proxy Tor validado.
+
 ## Novidades da versão 1.0.19
 
 - Barra fixa redesenhada como uma única barra de navegação inspirada no Safari.
@@ -93,7 +99,7 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 3. Caso o SmartScreen seja exibido, selecione **Mais informações → Executar assim mesmo**.
 4. O navegador criará automaticamente perfis, configurações e dados locais na pasta do usuário.
 
-Esta versão inclui `AirBrowser.exe` e os assets Velopack necessários para o atualizador integrado: `AirBrowser-1.0.19-full.nupkg`, `assets.win.json`, `RELEASES` e `releases.win.json`.
+Esta versão inclui `AirBrowser.exe` e os assets Velopack necessários para o atualizador integrado: `AirBrowser-1.0.20-full.nupkg`, `assets.win.json`, `RELEASES` e `releases.win.json`.
 
 Para instalar o navegador, baixe e execute apenas `AirBrowser.exe`; não baixe arquivos de código-fonte ou arquivos compactados de código como assets do produto.
 
@@ -106,10 +112,10 @@ Para instalar o navegador, baixe e execute apenas `AirBrowser.exe`; não baixe a
 
 ## Integridade
 
-SHA-256 do instalador `AirBrowser.exe` da versão `1.0.19`:
+SHA-256 do instalador `AirBrowser.exe` da versão `1.0.20`:
 
 ```text
-7D62A0D2849E98D1C3E4C5DEDECBFF3E486D71B4D6E5E8388E26CE82A5CDEA98
+0742DD911F4B46A80ED2500703090EFC1EC636A5E9A828B9C26A8E29CEADF322
 ```
 
 ## Atalhos
