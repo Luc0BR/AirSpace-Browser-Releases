@@ -38,6 +38,11 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 - Atualização automática por Velopack.
 - Interface baseada em transparência, vidro e controles compactos.
 
+## Novidades da versão 1.0.28
+
+- Cabeçalho do navegador mais fino.
+- Barra de pesquisa fixa expande até 100 px para cada lado e 1 px para cima/baixo.
+
 ## Novidades da versão 1.0.27
 
 - Falhas de navegação de rede agora mostram uma tela local responsiva com tentar novamente, início e voltar; respostas HTTP 404 e páginas internas não são substituídas.
@@ -137,7 +142,7 @@ O nome completo do produto continua **AirSpace Browser**. O nome visível no apl
 3. Caso o SmartScreen seja exibido, selecione **Mais informações → Executar assim mesmo**.
 4. O navegador criará automaticamente perfis, configurações e dados locais na pasta do usuário.
 
-Esta versão inclui `AirBrowser.exe` e os assets Velopack necessários para o atualizador integrado: `AirBrowser-1.0.27-full.nupkg`, `assets.win.json`, `RELEASES` e `releases.win.json`.
+Esta versão inclui `AirBrowser.exe` e os assets Velopack necessários para o atualizador integrado: `AirBrowser-1.0.28-full.nupkg`, `assets.win.json`, `RELEASES` e `releases.win.json`.
 
 Para instalar o navegador, baixe e execute apenas `AirBrowser.exe`; não baixe arquivos de código-fonte ou arquivos compactados de código como assets do produto.
 
@@ -150,10 +155,7 @@ Para instalar o navegador, baixe e execute apenas `AirBrowser.exe`; não baixe a
 
 ## Integridade
 
-SHA-256 do instalador `AirBrowser.exe` da versão `1.0.27`:
-
-```text
-FD8F85D4FEE75808ABB27EA77B6CB27E8D145D0F51129F90DB136869E1A8B738
+$14D88C875BF1D15235AE929F29C090E0EDA64E13148D3F65E79895F9B69270D27
 ```
 
 ## Atalhos
